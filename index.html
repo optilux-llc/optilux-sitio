@@ -11,7 +11,7 @@
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://optiluxconsultingtampa.com/assets/img/ivanisse.webp">
 <link rel="icon" type="image/jpeg" href="assets/img/logo-optilux.jpg">
-<link rel="preload" as="image" href="assets/img/ivanisse-recorte.webp">
+<link rel="preload" as="image" href="assets/img/ivanisse-bn.webp">
 <link rel="stylesheet" href="assets/css/portada.css">
 <!-- Meta Pixel (Optilux Landing) -->
 <script>
@@ -50,62 +50,103 @@ fbq('init','1482941046594540');fbq('track','PageView');
   <symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2.500" width="10" height="19" rx="2.500"/><path d="M11 18.500h2"/></symbol>
 </svg>
 
+<div class="loader" aria-hidden="true"><div class="loader-in"><img src="assets/img/logo-optilux.jpg" alt="" width="64" height="57"><span>OPTILUX</span></div></div>
+
 <header class="top">
-  <div class="wrap top-in">
-    <a class="brand" href="#inicio" aria-label="Optilux, inicio"><img src="assets/img/logo-optilux.jpg" alt="" width="44" height="39"><span>OPTILUX</span></a>
-    <a class="btn btn-sm" href="https://wa.me/18133379672?text=Hola%20Optilux%2C%20quiero%20impulsar%20mi%20negocio!" target="_blank" rel="noopener" data-wa><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>Diagnóstico gratis</a>
+  <div class="top-in">
+    <a class="brand" href="#inicio" aria-label="Optilux, inicio"><img src="assets/img/logo-optilux.jpg" alt="" width="40" height="36"><span>OPTILUX</span></a>
+    <nav class="pills" aria-label="Secciones">
+      <a href="#inicio">Inicio</a><a href="#trabajos">Trabajos</a><a href="#sistema">Sistema</a><a href="#clientes">Clientes</a><a href="#planes">Planes</a>
+    </nav>
+    <div class="top-r">
+      <div class="menu">
+        <button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu-list">Menú <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="menu-list" id="menu-list" hidden>
+          <div class="menu-h"><span>Secciones</span><button type="button" class="menu-x">Cerrar</button></div>
+          <a href="#inicio"><i>01</i>Inicio</a>
+          <a href="#trabajos"><i>02</i>Trabajos</a>
+          <a href="#sistema"><i>03</i>El sistema</a>
+          <a href="#metodo"><i>04</i>Cómo funciona</a>
+          <a href="#clientes"><i>05</i>Testimonios</a>
+          <a href="#planes"><i>06</i>Planes</a>
+          <a href="#faq"><i>07</i>Preguntas frecuentes</a>
+        </div>
+      </div>
+      <a class="btn-g" href="https://wa.me/18133379672?text=Hola%20Optilux%2C%20quiero%20impulsar%20mi%20negocio!" target="_blank" rel="noopener" data-wa>Diagnóstico<span class="hide-sm"> gratis</span><span class="ar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+    </div>
   </div>
 </header>
 
 <main id="inicio">
 
-<!-- HERO -->
 <section class="hero">
-  <div class="grid-bg" aria-hidden="true"></div>
+  <div class="ghost" aria-hidden="true">OPTILUX</div>
   <div class="wrap hero-in">
-    <div data-enter>
-      <span class="kicker"><i></i>Marketing para negocios locales · Tampa</span>
-      <h1>Más clientes en tu negocio, <span class="it">sin</span> publicar todos los días.</h1>
-      <p class="lead">Anuncios, web y WhatsApp trabajando juntos para que la gente de tu zona te encuentre, te escriba y agende contigo.</p>
-      <div class="hero-cta">
-        <a class="btn" href="https://wa.me/18133379672?text=Hola%20Optilux%2C%20quiero%20impulsar%20mi%20negocio!" target="_blank" rel="noopener" data-wa><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>Quiero mi diagnóstico gratis</a>
-        <a class="btn btn-line" href="#sistema">Ver cómo funciona</a>
+    <div class="hero-copy">
+      <span class="eyebrow e1">Marketing para negocios locales · Tampa</span>
+      <h1><span class="hl1"><span class="e2">Más clientes en tu</span></span><span class="hl1 big"><span class="e3">negocio</span></span><span class="hl1"><span class="e4">sin publicar <em>a diario.</em></span></span></h1>
+      <p class="lead e5">Anuncios, web y WhatsApp trabajando juntos para que la gente de tu zona te encuentre, te escriba y agende contigo.</p>
+      <div class="cta e6">
+        <a class="btn-d" href="https://wa.me/18133379672?text=Hola%20Optilux%2C%20quiero%20impulsar%20mi%20negocio!" target="_blank" rel="noopener" data-wa id="hero-cta">Quiero mi diagnóstico gratis<span class="ar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+        <a class="btn-o" href="#trabajos">Ver trabajos<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM4 9h16" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
       </div>
-      <ul class="facts" aria-label="Datos del diagnóstico">
-        <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Gratis y sin compromiso</li>
-        <li><svg class="i" aria-hidden="true"><use href="#i-clock"/></svg>30 minutos</li>
-        <li><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg>En Tampa o por Google Meet</li>
-      </ul>
+      <dl class="stats e7">
+        <div><dt>30<small>min</small></dt><dd>Diagnóstico<br>gratis</dd></div>
+        <div><dt>$997</dt><dd>Desde, pago<br>único</dd></div>
+      </dl>
     </div>
-    <div class="stage">
-      <div class="ring" aria-hidden="true"></div>
-      <div class="halo" aria-hidden="true"></div>
-      <img class="me" src="assets/img/ivanisse-recorte.webp" alt="Ivanisse Machado, fundadora de Optilux" width="800" height="840" fetchpriority="high">
-      <div class="tagname">Ivanisse Machado <span>· Fundadora</span></div>
-      <div class="card c-wa" aria-hidden="true"><span class="av"><svg viewBox="0 0 24 24"><use href="#i-wa"/></svg></span><span><b>Cliente nuevo</b>¿Tienen cita hoy a las 4?<br><small>ahora · WhatsApp</small></span><span class="badge-n">3</span></div>
-      <div class="card c-ad" aria-hidden="true"><div class="row"><b>Anuncio</b><span class="dot-live">Activo</span></div><small>Meta · a 5 millas de tu local</small><div class="bars"><i style="height:30%"></i><i style="height:45%"></i><i style="height:38%"></i><i style="height:62%"></i><i style="height:70%"></i><i style="height:88%"></i><i style="height:100%"></i></div></div>
-      <div class="card c-cal" aria-hidden="true"><b>Agenda de hoy</b><br><small>Citas confirmadas</small><div class="slots"><i class="f"></i><i class="f"></i><i></i><i class="f"></i><i class="f"></i><i class="f"></i><i class="f"></i><i></i></div></div>
+    <figure class="hero-ph e8">
+      <img src="assets/img/ivanisse-bn.webp" alt="Ivanisse Machado, fundadora de Optilux" width="800" height="840" fetchpriority="high">
+      <figcaption><b>Ivanisse Machado</b>Fundadora de Optilux</figcaption>
+    </figure>
+  </div>
+  <div class="logos" role="region" aria-label="Negocios con los que trabajamos">
+    <div class="logos-track">
+      <span>Barberías</span><span>Salones de belleza</span><span>Uñas y spa</span><span>Restaurantes</span><span>Cafeterías</span><span>Realtors</span><span>Clínicas</span><span>Gimnasios</span><span>Panaderías</span>
+      <span aria-hidden="true">Barberías</span><span aria-hidden="true">Salones de belleza</span><span aria-hidden="true">Uñas y spa</span><span aria-hidden="true">Restaurantes</span><span aria-hidden="true">Cafeterías</span><span aria-hidden="true">Realtors</span><span aria-hidden="true">Clínicas</span><span aria-hidden="true">Gimnasios</span><span aria-hidden="true">Panaderías</span>
     </div>
+    <button type="button" class="pause" aria-pressed="false" aria-label="Pausar la cinta"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></button>
   </div>
 </section>
 
-<!-- OFICIOS -->
-<div class="trades" role="region" aria-label="Negocios con los que trabajamos">
-  <div class="trades-track">
-    <span>Barberías</span><span>Salones de belleza</span><span>Uñas y spa</span><span>Restaurantes</span><span>Cafeterías</span><span>Realtors</span><span>Clínicas</span><span>Gimnasios</span>
-    <span aria-hidden="true">Barberías</span><span aria-hidden="true">Salones de belleza</span><span aria-hidden="true">Uñas y spa</span><span aria-hidden="true">Restaurantes</span><span aria-hidden="true">Cafeterías</span><span aria-hidden="true">Realtors</span><span aria-hidden="true">Clínicas</span><span aria-hidden="true">Gimnasios</span>
-  </div>
-  <button type="button" aria-pressed="false" aria-label="Pausar la cinta"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></button>
-</div>
-
-<!-- FRASE -->
-<section class="statement" aria-label="Lo que hacemos">
+<section class="sec work" id="trabajos">
   <div class="wrap">
-    <p>Tu negocio ya es bueno. Lo que falta es que la gente de tu zona <em>lo vea, te escriba y entre por la puerta.</em></p>
+    <div class="head-c">
+      <span class="eyebrow rv">Trabajos · anuncios reales de Optilux</span>
+      <h2 class="rv"><span>Anuncios que</span> <em>llenan locales.</em></h2>
+      <p class="rv">Una muestra de los anuncios que diseñamos para negocios de Tampa. Cada uno lleva a WhatsApp, donde el cliente agenda.</p>
+      <div class="chips rv" role="group" aria-label="Filtrar trabajos">
+        <button type="button" aria-pressed="true" data-f="todos">Todos</button>
+        <button type="button" aria-pressed="false" data-f="restaurante">Restaurantes</button>
+        <button type="button" aria-pressed="false" data-f="barberia">Barberías</button>
+        <button type="button" aria-pressed="false" data-f="belleza">Belleza</button>
+        <button type="button" aria-pressed="false" data-f="cafe">Cafeterías</button>
+      </div>
+    </div>
+  </div>
+  <div class="flow rv" aria-roledescription="carrusel" aria-label="Anuncios de Optilux">
+    <div class="flow-track">
+      <figure class="fc" data-c="restaurante"><img src="assets/img/trabajos/restaurante-antes-despues.webp" alt="Anuncio de restaurante: antes con mesas vacías, después lleno" width="480" height="600" loading="lazy"><figcaption><b>Restaurante</b>Antes y después</figcaption></figure>
+      <figure class="fc" data-c="barberia"><img src="assets/img/trabajos/barberia-antes-despues.webp" alt="Anuncio de barbería: antes sillas vacías, después llena" width="480" height="600" loading="lazy"><figcaption><b>Barbería</b>Antes y después</figcaption></figure>
+      <figure class="fc" data-c="cafe"><img src="assets/img/trabajos/cafe-duena.webp" alt="Anuncio de cafetería con la dueña triste y luego feliz" width="480" height="600" loading="lazy"><figcaption><b>Cafetería</b>Del local vacío al lleno</figcaption></figure>
+      <figure class="fc" data-c="restaurante"><img src="assets/img/trabajos/horas-muertas.webp" alt="Anuncio estilo foto rayada sobre las horas muertas de un negocio" width="480" height="600" loading="lazy"><figcaption><b>Horas muertas</b>Estilo nativo</figcaption></figure>
+      <figure class="fc" data-c="belleza"><img src="assets/img/trabajos/salon-esquina.webp" alt="Anuncio para salón de belleza: hay uno en cada esquina" width="480" height="600" loading="lazy"><figcaption><b>Salón de belleza</b>Uno en cada esquina</figcaption></figure>
+      <figure class="fc" data-c="barberia"><img src="assets/img/trabajos/barberia-esquina.webp" alt="Anuncio para barbería: hay un barbero en cada esquina" width="480" height="600" loading="lazy"><figcaption><b>Barbería</b>Uno en cada esquina</figcaption></figure>
+      <figure class="fc" data-c="cafe"><img src="assets/img/trabajos/cafe-dueno.webp" alt="Anuncio de cafetería con el dueño antes y después" width="480" height="600" loading="lazy"><figcaption><b>Cafetería</b>El dueño, antes y después</figcaption></figure>
+      <figure class="fc" data-c="belleza"><img src="assets/img/trabajos/pestanas-esquina.webp" alt="Anuncio para estudio de pestañas" width="480" height="600" loading="lazy"><figcaption><b>Pestañas</b>Uno en cada esquina</figcaption></figure>
+      <figure class="fc" data-c="restaurante"><img src="assets/img/trabajos/restaurante-esquina.webp" alt="Anuncio para restaurante: uno en cada esquina" width="480" height="600" loading="lazy"><figcaption><b>Restaurante</b>Uno en cada esquina</figcaption></figure>
+      <figure class="fc" data-c="cafe"><img src="assets/img/trabajos/horas-muertas-chat.webp" alt="Anuncio estilo chat sobre las horas sin clientes" width="480" height="600" loading="lazy"><figcaption><b>Horas muertas</b>Estilo chat</figcaption></figure>
+    </div>
+    <div class="flow-nav">
+      <button type="button" class="fprev" aria-label="Anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <span class="fcount" aria-live="polite">1 / 10</span>
+      <button type="button" class="fnext" aria-label="Siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>
   </div>
 </section>
 
-<!-- SISTEMA -->
+<div class="ticker" aria-hidden="true"><div class="ticker-track"><span>Anuncios en Meta</span><span>Web que vende</span><span>WhatsApp al instante</span><span>CRM y agenda</span><span>Diagnóstico gratis</span><span>Anuncios en Meta</span><span>Web que vende</span><span>WhatsApp al instante</span><span>CRM y agenda</span><span>Diagnóstico gratis</span></div></div>
+
 <section class="sec" id="sistema">
   <div class="wrap">
     <div class="sec-head">
@@ -162,7 +203,6 @@ fbq('init','1482941046594540');fbq('track','PageView');
   </div>
 </section>
 
-<!-- CÓMO FUNCIONA -->
 <section class="sec cream" id="metodo">
   <div class="wrap how">
     <div class="sticky-head">
@@ -179,35 +219,37 @@ fbq('init','1482941046594540');fbq('track','PageView');
   </div>
 </section>
 
-<!-- TESTIMONIOS -->
-<section class="sec cream" id="clientes" style="padding-top:0">
+<section class="sec tst" id="clientes">
+  <div class="tst-word" aria-hidden="true">TESTIMONIOS</div>
   <div class="wrap">
-    <div class="sec-head">
-      <div><span class="kicker reveal"><i></i>Clientes</span><h2 class="reveal">Negocios de Tampa que ya <span class="it">trabajan con nosotros.</span></h2></div>
-      <p class="reveal">Dueños de negocio como tú, contando qué cambió desde que trabajamos juntos.</p>
-    </div>
-    <div class="quotes">
-      <figure class="q big reveal"><span class="ej">EJEMPLO</span>
-        <span class="res">+00 %</span>
-        <blockquote>“Aquí va el testimonio principal, en palabras del cliente: qué problema tenía antes de Optilux y qué cambió después. Con una cifra concreta funciona mucho mejor.”</blockquote>
-        <figcaption><span class="av">AB</span><span><b>Nombre del cliente</b>Barbería · Tampa</span></figcaption>
+    <h2 class="sr">Testimonios de clientes en video</h2>
+    <div class="vts">
+      <figure class="vt v1 rv">
+        <div class="vt-frame">
+          <video src="assets/video/testimonio-cliente-1.mp4" poster="assets/video/testimonio-cliente-1.jpg" preload="none" playsinline width="540" height="960"></video>
+          <button type="button" class="vt-play" aria-label="Ver testimonio de clienta, 25 segundos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></button>
+          <span class="vt-len">0:25</span>
+        </div>
+        <figcaption><b>Clienta de Optilux</b>Tampa, FL<span class="stars" aria-label="5 de 5">★★★★★</span></figcaption>
       </figure>
-      <figure class="q reveal d1"><span class="ej">EJEMPLO</span>
-        <span class="res">00 citas</span>
-        <blockquote>“Segundo testimonio, corto y con un dato.”</blockquote>
-        <figcaption><span class="av">CD</span><span><b>Nombre del cliente</b>Salón de belleza · Tampa</span></figcaption>
-      </figure>
-      <figure class="q reveal d2"><span class="ej">EJEMPLO</span>
-        <span class="res">00 leads</span>
-        <blockquote>“Tercer testimonio, con foto del cliente o de su local.”</blockquote>
-        <figcaption><span class="av">EF</span><span><b>Nombre del cliente</b>Realtor · Tampa</span></figcaption>
+      <div class="vt-mid rv">
+        <span class="qm" aria-hidden="true">“</span>
+        <p>Nuestros clientes lo cuentan mejor que nosotros. Dale play y escucha qué cambió en su negocio.</p>
+        <a class="btn-d" href="https://wa.me/18133379672?text=Hola%20Optilux%2C%20quiero%20impulsar%20mi%20negocio!" target="_blank" rel="noopener" data-wa>Quiero resultados así<span class="ar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+      </div>
+      <figure class="vt v2 rv">
+        <div class="vt-frame">
+          <video src="assets/video/testimonio-cliente-2.mp4" poster="assets/video/testimonio-cliente-2.jpg" preload="none" playsinline width="540" height="960"></video>
+          <button type="button" class="vt-play" aria-label="Ver testimonio de cliente, 1 minuto 55 segundos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></button>
+          <span class="vt-len">1:55</span>
+        </div>
+        <figcaption><b>Cliente de Optilux</b>Tampa, FL<span class="stars" aria-label="5 de 5">★★★★★</span></figcaption>
       </figure>
     </div>
   </div>
 </section>
 
-<!-- PLANES -->
-<section class="sec" id="planes">
+<section class="sec cream" id="planes">
   <div class="wrap">
     <div class="sec-head">
       <div><span class="kicker reveal"><i></i>Qué incluye</span><h2 class="reveal">Un pago único, <span class="it">sin sorpresas.</span></h2></div>
@@ -241,7 +283,6 @@ fbq('init','1482941046594540');fbq('track','PageView');
   </div>
 </section>
 
-<!-- CIERRE -->
 <section class="sec close" id="agenda">
   <div class="grid-bg" aria-hidden="true"></div>
   <div class="wrap close-in">
@@ -261,22 +302,26 @@ fbq('init','1482941046594540');fbq('track','PageView');
   </div>
 </section>
 
-<!-- PREGUNTAS -->
-<section class="sec cream" id="faq">
+<section class="sec faqs" id="faq">
   <div class="wrap">
-    <div class="sec-head"><div><span class="kicker reveal"><i></i>Preguntas frecuentes</span><h2 class="reveal">Antes de <span class="it">escribirnos.</span></h2></div></div>
-    <div class="faq">
-      <details><summary>¿El diagnóstico tiene algún costo?</summary><p>No. Son 30 minutos gratis y sin compromiso. Si al final no encajamos, te lo decimos con honestidad.</p></details>
-      <details><summary>¿Cómo se agenda?</summary><p>Nos escribes por WhatsApp, te respondemos con los horarios libres y eliges el que te venga mejor. Presencial en Tampa de 9:00 AM a 4:00 PM, o por Google Meet hasta las 7:00 PM (hora de Tampa).</p></details>
-      <details><summary>¿Para qué tipo de negocio es?</summary><p>Para negocios que crecen con más clientes por la puerta: barberías, salones, uñas y spa, restaurantes, cafeterías, clínicas, gimnasios, realtors y similares.</p></details>
-      <details><summary>¿Cuánto cuesta trabajar con Optilux?</summary><p>Los planes empiezan en $997, pago único. En el diagnóstico te decimos cuál encaja con tu negocio y por qué.</p></details>
-      <details><summary>¿Tengo que saber de redes o de tecnología?</summary><p>No. Nosotros montamos y manejamos todo; tú atiendes a los clientes que llegan.</p></details>
-      <details><summary>¿Puedo cambiar o cancelar la cita?</summary><p>Sí. Escríbenos por el mismo WhatsApp y la movemos.</p></details>
+    <div class="faq-card rv">
+      <span class="faq-tag">Optilux · Preguntas frecuentes</span>
+      <h2><span>Antes de empezar,</span> <em>resolvamos tus dudas.</em></h2>
+      <div class="faq">
+        <details name="faq" open><summary><i>01</i>¿El diagnóstico tiene algún costo?<b aria-hidden="true"></b></summary><p>No. Son 30 minutos gratis y sin compromiso. Si al final no encajamos, te lo decimos con honestidad.</p></details>
+        <details name="faq"><summary><i>02</i>¿Cómo se agenda?<b aria-hidden="true"></b></summary><p>Nos escribes por WhatsApp, te respondemos con los horarios libres y eliges el que te venga mejor. Presencial en Tampa de 9:00 AM a 4:00 PM, o por Google Meet hasta las 7:00 PM (hora de Tampa).</p></details>
+        <details name="faq"><summary><i>03</i>¿Para qué tipo de negocio es?<b aria-hidden="true"></b></summary><p>Para negocios que crecen con más clientes por la puerta: barberías, salones, uñas y spa, restaurantes, cafeterías, clínicas, gimnasios, realtors y similares.</p></details>
+        <details name="faq"><summary><i>04</i>¿Cuánto cuesta trabajar con Optilux?<b aria-hidden="true"></b></summary><p>Los planes empiezan en $997, pago único. En el diagnóstico te decimos cuál encaja con tu negocio y por qué.</p></details>
+        <details name="faq"><summary><i>05</i>¿Tengo que saber de redes o de tecnología?<b aria-hidden="true"></b></summary><p>No. Nosotros montamos y manejamos todo; tú atiendes a los clientes que llegan.</p></details>
+        <details name="faq"><summary><i>06</i>¿Puedo cambiar o cancelar la cita?<b aria-hidden="true"></b></summary><p>Sí. Escríbenos por el mismo WhatsApp y la movemos.</p></details>
+      </div>
+      <a class="btn-d" href="https://wa.me/18133379672?text=Hola%20Optilux%2C%20quiero%20impulsar%20mi%20negocio!" target="_blank" rel="noopener" data-wa>Escríbenos por WhatsApp<span class="ar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
     </div>
   </div>
 </section>
 
 </main>
+
 
 <footer class="foot">
   <div class="wrap">
