@@ -1,4 +1,4 @@
-/* Portada v5 · Optilux: menú, carrusel 3D de trabajos con filtros, testimonios, línea de pasos
+/* Portada v5 · Optilux: menú, muro de anuncios (videos + flyers) en movimiento con filtros, testimonios, línea de pasos
    que se llena con el scroll, entradas suaves, barra de WhatsApp y Pixel. */
 (function () {
   'use strict';
@@ -24,58 +24,66 @@
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !ml.hidden) { menu(false); mb.focus(); } });
   }
 
-  // carrusel 3D de trabajos
-  var flow = $('.flow'), cards = $$('.fc'), cur = 0, list = cards, timer = null;
-  function layout() {
-    var w = window.innerWidth, gap = w < 700 ? 120 : w < 1060 ? 190 : 250;
-    list.forEach(function (c, i) {
-      var o = i - cur, n = list.length;
-      if (o > n / 2) o -= n;
-      if (o < -n / 2) o += n;
-      var a = Math.abs(o);
-      c.style.transform = 'translateX(calc(-50% + ' + (o * gap) + 'px)) translateZ(' + (-a * 140) + 'px) rotateY(' + (o * -24) + 'deg)';
-      c.style.zIndex = 20 - a;
-      c.style.opacity = a > 3 ? 0 : 1;
-      c.style.filter = a ? 'brightness(' + (1 - a * .12) + ')' : 'none';
-      c.classList.toggle('on', a === 0);
-      c.setAttribute('aria-hidden', a === 0 ? 'false' : 'true');
-    });
-    var ct = $('.fcount');
-    if (ct) ct.textContent = (cur + 1) + ' / ' + list.length;
-  }
-  function go(d) { cur = (cur + d + list.length) % list.length; layout(); }
-  function auto() { clearInterval(timer); if (!reduce) timer = setInterval(function () { go(1); }, 3200); }
-  if (flow) {
-    $('.fprev').addEventListener('click', function () { go(-1); auto(); });
-    $('.fnext').addEventListener('click', function () { go(1); auto(); });
-    cards.forEach(function (c) {
-      c.addEventListener('click', function () {
-        var i = list.indexOf(c);
-        if (i > -1 && i !== cur) { cur = i; layout(); auto(); }
+  // muro de anuncios en movimiento: flyers + videos
+  var wall = $('.wall');
+  if (wall) {
+    // duplicar cada fila para que el bucle no tenga corte
+    $$('.mq-track', wall).forEach(function (t) {
+      $$('.mc', t).forEach(function (c) {
+        var k = c.cloneNode(true);
+        k.setAttribute('aria-hidden', 'true');
+        k.setAttribute('tabindex', '-1');
+        t.appendChild(k);
       });
     });
-    flow.addEventListener('mouseenter', function () { clearInterval(timer); });
-    flow.addEventListener('mouseleave', auto);
-    var sx = null, tr = $('.flow-track');
-    tr.addEventListener('pointerdown', function (e) { sx = e.clientX; });
-    tr.addEventListener('pointerup', function (e) {
-      if (sx !== null && Math.abs(e.clientX - sx) > 40) { go(e.clientX < sx ? 1 : -1); auto(); }
-      sx = null;
+    var loops = $$('.mv video', wall);
+    var started = false;
+    function playLoops(on) {
+      loops.forEach(function (v) {
+        if (on) {
+          if (!v.getAttribute('src')) v.setAttribute('src', v.getAttribute('data-loop'));
+          if (!reduce && !wall.classList.contains('paused')) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+        } else v.pause();
+      });
+    }
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (es) {
+        es.forEach(function (e) { started = e.isIntersecting; playLoops(started); });
+      }, { rootMargin: '200px' }).observe(wall);
+    }
+    var pb = $('.mq-pause');
+    pb.addEventListener('click', function () {
+      var on = wall.classList.toggle('paused');
+      pb.setAttribute('aria-pressed', on ? 'true' : 'false');
+      pb.setAttribute('aria-label', on ? 'Reanudar el movimiento' : 'Pausar el movimiento');
+      $('span', pb).textContent = on ? 'Reanudar' : 'Pausar';
+      playLoops(!on && started);
     });
+    // filtros
     $$('.chips button').forEach(function (b) {
       b.addEventListener('click', function () {
         $$('.chips button').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
         var f = b.getAttribute('data-f');
-        list = cards.filter(function (c) {
-          var ok = f === 'todos' || c.getAttribute('data-c') === f;
-          c.classList.toggle('off', !ok);
-          return ok;
+        $$('.mc', wall).forEach(function (c) {
+          c.classList.toggle('off', !(f === 'todos' || c.getAttribute('data-c') === f));
         });
-        cur = 0; layout(); auto();
       });
     });
-    window.addEventListener('resize', layout);
-    layout(); auto();
+    // video con sonido en ventana
+    var box = $('.vbox'), bv = $('video', box);
+    function closeBox() { bv.pause(); if (box.open) box.close(); }
+    wall.addEventListener('click', function (e) {
+      var c = e.target.closest('.mv');
+      if (!c) return;
+      bv.setAttribute('src', c.getAttribute('data-src'));
+      $('.vbox-t', box).textContent = c.getAttribute('data-t');
+      if (box.showModal) box.showModal(); else box.setAttribute('open', '');
+      var p = bv.play(); if (p && p.catch) p.catch(function () {});
+      if (window.fbq) fbq('trackCustom', 'VerAnuncio', { anuncio: c.getAttribute('data-t') });
+    });
+    $('.vbox-x', box).addEventListener('click', closeBox);
+    box.addEventListener('click', function (e) { if (e.target === box) closeBox(); });
+    box.addEventListener('close', function () { bv.pause(); });
   }
 
   // testimonios en video: play con sonido; solo suena uno a la vez
