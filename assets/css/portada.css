@@ -435,3 +435,4 @@ svg.i{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:2.1;stroke
 .pause{background:var(--navy);border-color:transparent}
 .tst{padding-top:clamp(56px,8vh,90px)}
 @media (max-width:700px){.proof{font-size:13px;padding-right:12px}.pf img,.pf i{width:34px;height:34px}}
+.stats dt small.pre{font:700 13px "DM Sans";letter-spacing:.08em;text-transform:uppercase;margin:0 6px 0 0;vertical-align:middle;color:var(--muted)}
