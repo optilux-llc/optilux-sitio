@@ -143,7 +143,7 @@ export async function start({ stage, calm, base, readScroll, pose, paintText, re
   function frame(ms) {
     requestAnimationFrame(frame);
     const s = readScroll(); paintText(s);
-    if (scrollY > document.querySelector('footer').offsetTop) return;
+    if (scrollY > document.querySelector('.after').offsetTop) return;
     const dt = Math.min(.1, (ms - lastT) / 1000); lastT = ms;
     // Si el equipo va lento, baja la resolución en vez de perder fluidez
     slow = dt > .03 ? slow + 1 : Math.max(0, slow - 1); if (slow > 40 && R.getPixelRatio() > 1) { R.setPixelRatio(Math.max(1, R.getPixelRatio() * .75)); R.setSize(W, H, false); slow = 0; }

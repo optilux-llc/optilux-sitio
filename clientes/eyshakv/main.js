@@ -22,11 +22,15 @@ const film = [
   S({ bg: '#12392b', az: 228, el: 22, d: 9.27, lid: 1, ring: 1, ing: 3 }, { az: 236 }),
   S({ bg: '#ffb3c4', az: 270, el: 12, d: 7.68, lid: 1, pet: 1, fl: 1 }, { az: 292 }),
   S({ bg: '#ffe0e4', az: 310, el: 38, d: 5.88, lid: 1, ty: 1.27 }, { az: 326, d: 5.31 }),
-  S({ bg: '#b80f41', az: 352, el: 9, d: 7.12, lid: 0, pet: 1, fl: 1 }, { az: 368 }),
+  S({ bg: '#b80f41', az: 352, el: 9, d: 8.4, x: .25, lid: 0, pet: 1 }, { az: 368 }),
 ];
 
 // En vertical la crema llena la pantalla desde el principio, para que el texto quede encima de ella
-const filmTall = film.map((k, i) => i === 2 ? [{ ...k[0], d: 2.05, el: 58 }, { ...k[1], d: 1.75 }] : k);
+// y en la oferta el frasco se achica y sube, para dejar sitio a las opciones
+const filmTall = film.map((k, i) => i === 2 ? [{ ...k[0], d: 2.05, el: 58 }, { ...k[1], d: 1.75 }] : i === film.length - 1 ? k.map(e => ({ ...e, d: 10.6, ty: .55 })) : k);
+
+// Pantallas bajas (el navegador de Instagram o Facebook): el frasco se aleja para no tapar el texto. Mismo corte y factor que .still en style.css
+const low = matchMedia('(max-height:740px) and (max-aspect-ratio:1/1)');
 
 function readScroll() {
   const vh = innerHeight, y = scrollY;
@@ -42,6 +46,7 @@ function pose({ i, q, t }) {
   const film_ = innerWidth < 800 || innerWidth < innerHeight ? filmTall : film;
   const [A, B] = film_[i], a = t ? B : A, b = t ? film_[i + 1][0] : B, k = t ? ease(t) : q, o = {};
   for (const n in base) o[n] = n === 'bg' ? a.bg.map((c, n) => lerp(c, b.bg[n], k)) : lerp(a[n], b[n], k);
+  if (low.matches) o.d *= 1 + .25 * clamp((o.d - 3) / 3);
   return o;
 }
 let ink;
