@@ -6,6 +6,7 @@ Una carpeta por cliente. Cada una es un sitio estático (HTML, CSS y JS, sin bui
 |---|---|---|
 | Maydelin Aguilar · Agente de seguros (FL y TX) | [`maydelin/`](maydelin/) | `cliente-maydelin` |
 | YudaPro Cleaning (Tampa) | [`yudapro/`](yudapro/) | `cliente-yudapro` |
+| EyshaKv · Manteca de hibisco (Dallas) | [`eyshakv/`](eyshakv/) | `cliente-eyshakv` |
 
 ## Por qué aquí y no en optilux-crm
 optilux-crm es privado y pertenece a la organización optilux-llc. El plan Hobby de Vercel no despliega repos privados de organizaciones, así que las páginas de clientes viven en este repo público.
