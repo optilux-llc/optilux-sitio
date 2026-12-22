@@ -8,7 +8,10 @@ p{margin:18px 0 0;max-width:36ch;font-size:clamp(17px,1.4vw,20px);text-wrap:pret
 a{color:inherit}
 :focus-visible{outline:3px solid var(--gold);outline-offset:4px;border-radius:6px}
 #stage{position:fixed;inset:0;height:100lvh;z-index:0;background:#b80f41}
-#c{display:block;width:100%;height:100%}
+#c{display:block;position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .5s}
+/* La foto fija ocupa exactamente el sitio del modelo 3D (mismas cuentas que `fit` en escena.js) */
+.still{position:absolute;--s:min(100lvh,58.82vw);width:var(--s);height:var(--s);left:70%;top:50%;transform:translate(-50%,-50%);transition:opacity .3s .4s}
+.live #c{opacity:1}.live .still{opacity:0}
 main{position:relative;z-index:1;pointer-events:none}
 .s{height:210vh}.s.long{height:270vh}
 .t{position:sticky;top:0;height:100vh;height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:80px max(24px,calc(50vw - 620px));}
@@ -35,8 +38,8 @@ footer{position:relative;z-index:2;background:#3a0719;color:#fff;padding:96px 0 
 .others i{width:34px;height:34px;border-radius:50%;flex:none;transition:transform .25s}.others span{margin-left:auto;font:500 17px Figtree,sans-serif;white-space:nowrap}
 @media(hover:hover){.others a:hover i{transform:scale(1.35)}}
 .end{display:flex;flex-wrap:wrap;gap:12px 32px;align-items:center;margin-top:72px}.end a{margin-left:auto}
-.nogl #stage{background-image:url(poster.jpg);background-size:cover;background-position:center}.nogl #c{display:none}
 @media(max-width:800px),(max-aspect-ratio:1/1){
+.still{--s:min(89.29lvh,121.95vw);left:50%;top:33%}
 nav{display:none}header{padding:12px 20px}header .btn{margin-left:auto}
 .t{justify-content:flex-end;padding:80px 20px 34px}.t>*{width:100%}
 p{margin-top:12px}ul,ol{margin-top:12px}.props li{padding:9px 0}ol li{padding:5px 0}.btn{margin-top:20px}.btn.small{margin:0 0 0 auto}.end a{margin:0}}

@@ -10,9 +10,16 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Gloock&display=swap">
 <link rel="stylesheet" href="style.css">
 <script type="importmap">{"imports":{"three":"./lib/three.module.min.js"}}</script>
+<link rel="modulepreload" href="main.js">
+<link rel="modulepreload" href="util.js">
+<link rel="modulepreload" href="escena.js">
+<link rel="modulepreload" href="lib/three.module.min.js">
+<link rel="modulepreload" href="lib/RoomEnvironment.js">
+<link rel="preload" as="image" crossorigin href="img/etiqueta.jpg">
+<link rel="preload" as="image" crossorigin href="img/madera.jpg">
 </head><body>
 <a class="skip" href="#precio">Ir al precio</a>
-<div id="stage" aria-hidden="true"><canvas id="c"></canvas></div>
+<div id="stage" aria-hidden="true"><img class="still" src="img/frasco.webp" alt="" width="1000" height="1000" fetchpriority="high"><canvas id="c"></canvas></div>
 <header id="top"><a class="logo" href="#inicio"><img src="img/logo.png" alt="EyshaKv, inicio" width="56" height="54"></a>
 <nav aria-label="Secciones"><a href="#crema">La crema</a><a href="#ingredientes">Ingredientes</a><a href="#uso">Modo de uso</a></nav>
 <a class="btn small" href="#precio">Ver precio</a></header>
